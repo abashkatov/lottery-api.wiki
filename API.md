@@ -53,3 +53,11 @@
   "image": string (разрешены форматы: jpg, jpeg, png),
 }
 ```
+
+### /lots/counters GET - возвращает счётчики лотов для текущего пользователя
+```json
+{
+    "total": int,
+    "my": int
+}
+```
