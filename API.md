@@ -40,6 +40,7 @@
   "address": string (255),
   "priceStart": int,
   "priceStep": int,
+  "status": enum(open, sales, closed, draft),
   "biddingEnd" string (format "date tim": 2022-10-28T17:10:48+00:00),
 }
 ```
