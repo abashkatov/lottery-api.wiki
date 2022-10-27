@@ -24,8 +24,26 @@
   "biddingEnd" string (format "date tim": 2022-10-28T17:10:48+00:00),
 }
 ```
+
 /lots/{lot} GET - получить лот по айди
 
 /lots/{lot} PATCH - изменить лот
+### Пейлоад:
+```json
+{
+  "title": string (255),
+  "description": string (255),
+  "address": string (255),
+  "priceStart": int,
+  "priceStep": int,
+  "biddingEnd" string (format "date tim": 2022-10-28T17:10:48+00:00),
+}
+```
 
 /lots/{lot}/image POST - загрузить изображение к лоту
+### Пейлоад:
+```json
+{
+  "image": string (разрешены форматы: jpg, jpeg, png),
+}
+```
